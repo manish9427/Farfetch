@@ -16,7 +16,7 @@ Have a look ⬇️
 
 ## Live Link
 
-- [Deploy_Link](https://farfetch-eight.vercel.app/)
+- [Deploy_Link](https://ecommerce-platform-manish.vercel.app)
 
 ## Features
 
